@@ -4,9 +4,7 @@ author: "Jeremiah"
 date: "January 4, 2016"
 output: word_document
 
-As in Jan 8, This project proposal is going to present 
-
-"Researching Collaborative Translation:An International Symposium, Hong Kong Baptist University,7-8 April 2016. Hosted By: Centre for Translation, Hong Kong Baptist University" 
+As in Jan 8, This project proposal is going to present in Researching Collaborative Translation:An International Symposium, Hong Kong Baptist University,7-8 April 2016. Hosted By: Centre for Translation, Hong Kong Baptist University. 
 ---
 
 
