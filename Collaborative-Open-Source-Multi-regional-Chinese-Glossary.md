@@ -2,8 +2,11 @@
 title: "COSMRD -- Collaborative Open Source Multi-regional Dictionary"
 author: "Jeremiah"
 date: "January 4, 2016"
+format: This text based on R Markdown langauge and hosted in github: 
+https://github.com/JChungYS/Collaborative-Multi-regional-Chinese-Glossary/wiki/Collaborative-Open-Source-Multi-regional-Chinese-Glossary/
 output: word_document
-notes: As in Jan 8, This project proposal is going to present in Researching Collaborative Translation:An International Symposium, Hong Kong Baptist University,7-8 April 2016. Hosted By: Centre for Translation, Hong Kong Baptist University. 
+notes: As in Jan 8, This project proposal is going to present in Researching Collaborative Translation:An International Symposium, Hong Kong Baptist University,7-8 April 2016. Hosted By: Centre for Translation, Hong Kong Baptist University.
+ 
 
 ---
 
